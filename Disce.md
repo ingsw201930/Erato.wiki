@@ -1,5 +1,5 @@
 
-![](https://github.com/dhasane/disce/blob/master/adicional/logo.jpg)
+![](https://github.com/ingsw201930/Disce/blob/master/adicional/logo.jpg)
 
 # Silver Steel Systems [ 3S ]  
 
