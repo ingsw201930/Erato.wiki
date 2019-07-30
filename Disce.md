@@ -1,13 +1,6 @@
-
-![](https://github.com/ingsw201930/Disce/blob/master/adicional/logo.jpg)
-
-# Silver Steel Systems [ 3S ]
-
-## Proyecto: Disce 
-
 ## Integrantes del proyecto:   
 ### Laura Donado : Gerente
-Nací en Argentina, ya hace varios años. Soy ingeniera electrónica y estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, jugadora de futbol sala, miembro IEEE y presidente capitulo de CS. Me gustan los videojuegos, programar y las series.  
+Nací en Argentina. Soy ingeniera electrónica y estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, jugadora de futbol sala, miembro IEEE y presidente capitulo de CS. Me gustan los videojuegos, programar y las series.  
 
 ### Omar Espinel :   Director de valoración de requerimientos
 Estudiante de ingeniería electrónica e ingeniería de sistemas de la Universidad Javeriana, entusiasta del deporte, el entretenimiento digital, los animales y el arte, creativo, alegre y dinámico con habilidades de trabajo en grupo, con un gusto por la cultura japonesa y todo lo relacionado con el mundo digital y la creación de contenido.  
